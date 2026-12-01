@@ -1,5 +1,5 @@
 {
- "next_text": 15,
+ "next_text": 16,
  "next_general": 5,
  "image_uses": {
   "league_italy.jpg": 1,
@@ -16,7 +16,8 @@
   "004.jpg": 1,
   "league_efeler.jpg": 1,
   "022.jpg": 1,
-  "005.jpg": 1
+  "005.jpg": 1,
+  "011.jpg": 1
  },
  "cycle": 0,
  "history": [
@@ -109,6 +110,12 @@
    "text_id": "en-015",
    "image": "005.jpg",
    "tweet_id": "2127419932149481766"
+  },
+  {
+   "time": "2026-12-01T16:11:05+00:00",
+   "text_id": "en-016",
+   "image": "011.jpg",
+   "tweet_id": "2127797644085035443"
   }
  ]
 }
