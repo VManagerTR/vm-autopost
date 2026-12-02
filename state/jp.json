@@ -1,5 +1,5 @@
 {
- "next_text": 16,
+ "next_text": 17,
  "next_general": 6,
  "image_uses": {
   "league_japan.jpg": 1,
@@ -15,7 +15,8 @@
   "league_russia.jpg": 1,
   "022.jpg": 1,
   "006.jpg": 1,
-  "012.jpg": 1
+  "012.jpg": 1,
+  "league_efeler.jpg": 1
  },
  "cycle": 0,
  "history": [
@@ -114,6 +115,12 @@
    "text_id": "jp-016",
    "image": "012.jpg",
    "tweet_id": "2127766061802312099"
+  },
+  {
+   "time": "2026-12-02T14:07:48+00:00",
+   "text_id": "jp-017",
+   "image": "league_efeler.jpg",
+   "tweet_id": "2128129005807120703"
   }
  ]
 }
