@@ -1,5 +1,5 @@
 {
- "next_text": 21,
+ "next_text": 22,
  "next_general": 8,
  "image_uses": {
   "league_efeler.jpg": 1,
@@ -20,7 +20,8 @@
   "007.jpg": 1,
   "026.jpg": 1,
   "008.jpg": 1,
-  "league_japan.jpg": 1
+  "league_japan.jpg": 1,
+  "009.jpg": 1
  },
  "cycle": 0,
  "history": [
@@ -149,6 +150,12 @@
    "text_id": "tr-021",
    "image": "league_japan.jpg",
    "tweet_id": "2129649651280445661"
+  },
+  {
+   "time": "2026-12-07T19:08:26+00:00",
+   "text_id": "tr-022",
+   "image": "009.jpg",
+   "tweet_id": "2130016600296468668"
   }
  ]
 }
