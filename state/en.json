@@ -1,6 +1,6 @@
 {
- "next_text": 29,
- "next_general": 11,
+ "next_text": 30,
+ "next_general": 12,
  "image_uses": {
   "league_italy.jpg": 1,
   "013.jpg": 1,
@@ -22,7 +22,7 @@
   "007.jpg": 1,
   "008.jpg": 1,
   "league_turkey-1.jpg": 1,
-  "012.jpg": 1,
+  "012.jpg": 2,
   "016.jpg": 1,
   "019.jpg": 1,
   "018.jpg": 1,
@@ -203,6 +203,12 @@
    "text_id": "en-029",
    "image": "017.jpg",
    "tweet_id": "2132505172375208018"
+  },
+  {
+   "time": "2026-12-15T15:42:03+00:00",
+   "text_id": "en-030",
+   "image": "012.jpg",
+   "tweet_id": "2132863766505079077"
   }
  ]
 }
