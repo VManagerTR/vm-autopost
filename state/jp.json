@@ -1,5 +1,5 @@
 {
- "next_text": 33,
+ "next_text": 34,
  "next_general": 15,
  "image_uses": {
   "league_japan.jpg": 1,
@@ -24,7 +24,8 @@
   "015.jpg": 2,
   "028.jpg": 1,
   "013.jpg": 1,
-  "014.jpg": 2
+  "014.jpg": 2,
+  "032.jpg": 1
  },
  "cycle": 0,
  "history": [
@@ -225,6 +226,12 @@
    "text_id": "jp-033",
    "image": "015.jpg",
    "tweet_id": "2133980203479175484"
+  },
+  {
+   "time": "2026-12-19T16:54:58+00:00",
+   "text_id": "jp-034",
+   "image": "032.jpg",
+   "tweet_id": "2134331669247414288"
   }
  ]
 }
