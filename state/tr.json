@@ -1,6 +1,6 @@
 {
- "next_text": 36,
- "next_general": 15,
+ "next_text": 37,
+ "next_general": 16,
  "image_uses": {
   "league_efeler.jpg": 1,
   "002.jpg": 2,
@@ -15,7 +15,7 @@
   "005.jpg": 1,
   "league_poland.jpg": 1,
   "012.jpg": 2,
-  "016.jpg": 1,
+  "016.jpg": 2,
   "league_russia.jpg": 1,
   "007.jpg": 1,
   "026.jpg": 1,
@@ -249,6 +249,12 @@
    "text_id": "tr-036",
    "image": "034.jpg",
    "tweet_id": "2135169205850825060"
+  },
+  {
+   "time": "2026-12-23T22:48:36+00:00",
+   "text_id": "tr-037",
+   "image": "016.jpg",
+   "tweet_id": "2135870214226973014"
   }
  ]
 }
