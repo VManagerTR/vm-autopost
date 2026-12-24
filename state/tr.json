@@ -1,5 +1,5 @@
 {
- "next_text": 37,
+ "next_text": 38,
  "next_general": 16,
  "image_uses": {
   "league_efeler.jpg": 1,
@@ -7,7 +7,7 @@
   "001.jpg": 1,
   "017.jpg": 1,
   "league_turkey-1.jpg": 1,
-  "003.jpg": 1,
+  "003.jpg": 2,
   "004.jpg": 1,
   "league_italy.jpg": 1,
   "006.jpg": 2,
@@ -255,6 +255,12 @@
    "text_id": "tr-037",
    "image": "016.jpg",
    "tweet_id": "2135870214226973014"
+  },
+  {
+   "time": "2026-12-24T22:44:20+00:00",
+   "text_id": "tr-038",
+   "image": "003.jpg",
+   "tweet_id": "2136231527818416411"
   }
  ]
 }
