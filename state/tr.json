@@ -1,6 +1,6 @@
 {
- "next_text": 40,
- "next_general": 17,
+ "next_text": 41,
+ "next_general": 18,
  "image_uses": {
   "league_efeler.jpg": 1,
   "002.jpg": 2,
@@ -31,7 +31,7 @@
   "032.jpg": 1,
   "015.jpg": 1,
   "034.jpg": 1,
-  "018.jpg": 1
+  "018.jpg": 2
  },
  "cycle": 0,
  "history": [
@@ -274,6 +274,12 @@
    "text_id": "tr-040",
    "image": "018.jpg",
    "tweet_id": "2136940039342817726"
+  },
+  {
+   "time": "2026-12-27T22:04:24+00:00",
+   "text_id": "tr-041",
+   "image": "018.jpg",
+   "tweet_id": "2137308640680034418"
   }
  ]
 }
