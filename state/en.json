@@ -1,6 +1,6 @@
 {
- "next_text": 42,
- "next_general": 17,
+ "next_text": 43,
+ "next_general": 18,
  "image_uses": {
   "league_italy.jpg": 1,
   "013.jpg": 2,
@@ -25,7 +25,7 @@
   "012.jpg": 2,
   "016.jpg": 2,
   "019.jpg": 2,
-  "018.jpg": 2,
+  "018.jpg": 3,
   "017.jpg": 2,
   "014.jpg": 2,
   "035.jpg": 1,
@@ -287,6 +287,12 @@
    "text_id": "en-042",
    "image": "017.jpg",
    "tweet_id": "2137259632041341152"
+  },
+  {
+   "time": "2026-12-28T23:46:26+00:00",
+   "text_id": "en-043",
+   "image": "018.jpg",
+   "tweet_id": "2137696706946863433"
   }
  ]
 }
